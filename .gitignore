@@ -1,0 +1,25 @@
+# Python artifacts
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+
+# Matplotlib / temp caches
+reports/.mplconfig/
+reports/.browser_tmp/
+
+# Supplied confidential assessment datasets & original PDF prints (do not publish without authorization)
+train-test.csv
+validation.csv
+validation-predictions-template.csv
+december-chart-inputs.csv
+code.py
+*.pdf
+!reports/assessment_report.pdf
+
+# OS & editor artifacts
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
